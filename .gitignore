@@ -1,0 +1,30 @@
+# Python environments and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local model, pip, and runtime caches
+.cache/
+work/
+*.log
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# User media and local evaluation artifacts
+results/*
+!results/.gitkeep
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.opus
+*.webm
+*.mp4
+*.mov
+*.mkv
+*.avi
